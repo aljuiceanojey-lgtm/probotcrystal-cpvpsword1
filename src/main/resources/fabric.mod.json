@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "probot",
+  "version": "1.0.0",
+  "name": "ProBot Client",
+  "description": "PvP Client Menu: Auto CPVP Sword, Safe Pearl Crystal Bot, High-Altitude Legit Elytra Mace, and Auto Totem",
+  "authors": ["ProBot"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {},
+  "mixins": [
+    "probot.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

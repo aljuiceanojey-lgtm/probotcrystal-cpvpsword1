@@ -1,25 +1,24 @@
 package com.probot;
 
-public final class CombatMode {
+public class CombatMode {
     public enum Mode {
         OFF,
         CRYSTAL,
-        SWORD
+        SWORD,
+        MACE
     }
 
-    private static Mode current = Mode.OFF;
-
-    public static Mode get() {
-        return current;
-    }
+    public static Mode CURRENT = Mode.OFF;
 
     public static void toggleCrystal() {
-        current = current == Mode.CRYSTAL ? Mode.OFF : Mode.CRYSTAL;
+        CURRENT = (CURRENT == Mode.CRYSTAL) ? Mode.OFF : Mode.CRYSTAL;
     }
 
     public static void toggleSword() {
-        current = current == Mode.SWORD ? Mode.OFF : Mode.SWORD;
+        CURRENT = (CURRENT == Mode.SWORD) ? Mode.OFF : Mode.SWORD;
     }
 
-    private CombatMode() {}
+    public static void toggleMace() {
+        CURRENT = (CURRENT == Mode.MACE) ? Mode.OFF : Mode.MACE;
+    }
 }
